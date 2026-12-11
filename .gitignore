@@ -1,0 +1,11 @@
+# Keep accidental credentials and local configuration out of this public site.
+.env
+.env.*
+credentials/
+*.pem
+*.key
+*client_secret*.json
+*oauth*.json
+*token*.json
+*developer*token*
+*customer*id*
